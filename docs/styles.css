@@ -1,0 +1,72 @@
+*{box-sizing:border-box}
+:root{color:#0a2b47;background:#fffdf9;font:100%/1.53 "Segoe UI",Arial,sans-serif}
+body, h1,h2,h3,p{margin:0}
+a{color:inherit;text-underline-offset:.3rem}
+button,a{-webkit-tap-highlight-color:transparent}
+button:focus-visible,a:focus-visible,video:focus-visible{outline:3px solid #e29b1f;outline-offset:5px}
+.inner{max-width:87rem;width:89%;margin:auto}
+header,.night,.ask,footer{background:#082641;color:white}
+header .inner,nav,.brand,.ask .inner{display:flex;align-items:center;justify-content:space-between;gap:2rem}
+header .inner{padding:1.2rem 0;border-bottom:1px solid #ffffff35}
+.brand{font-family:Georgia,serif;font-size:1.3rem;gap:.8rem;color:#ffe0a6;text-decoration:none}
+nav a{text-decoration:none;font-size:1rem}
+nav a:hover{text-decoration:underline}
+.night{background:radial-gradient(ellipse at 75% 55%,#16457b,transparent 58%),linear-gradient(#082641,#071f3e)}
+.pair{display:grid;grid-template-columns:0.87fr 1.53fr;gap:clamp(2rem,4vw,5rem);align-items:center;padding:clamp(3rem,5.3vw,6.9rem) 0}
+.reverse{grid-template-columns:1.43fr 1fr}
+.reverse .words{order:2}
+.kicker{font-size:.875rem;letter-spacing:.11em;text-transform:uppercase;font-weight:650;color:#ffda8f;margin-bottom:1rem}
+.reverse .kicker{color:#0b6863}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:400;text-wrap:balance;line-height:1.05;letter-spacing:-.03em}
+h1{font-size:clamp(3.55rem,5.65vw,6.1rem);color:#ffebbe}
+h2{font-size:clamp(2.4rem,3.8vw,4rem)}
+h3{font-size:1.6rem;letter-spacing:-.02em}
+.words p:not(.kicker),.ask p:not(.kicker){font-size:clamp(1rem,1.14vw,1.15rem);margin-top:1rem;max-width:43rem}
+.night .words p:not(.kicker),.ask p:not(.kicker){color:#e1ebfa}
+.media{overflow:hidden;position:relative;border-radius:1rem;box-shadow:0 12px 40px #102e4c29;background:#082641}
+.night .media{box-shadow:0 22px 75px #00102c99,0 0 0 1px #fff3da42}
+video{display:block;width:100%;aspect-ratio:16/9;object-fit:contain}
+.reverse video{aspect-ratio:1366/840}
+button,.contact{padding:.86rem 1.38rem;border:0;border-radius:2rem;font:600 1rem/1.4 "Segoe UI",Arial,sans-serif;cursor:pointer;background:#ffdd97;color:#071f3e;text-decoration:none;transition:box-shadow .2s}
+button{margin-top:1.55rem}button span{font-size:.875rem;margin-right:.45rem}
+.reverse button{background:#07595a;color:#fff}
+button:hover,.contact:hover{box-shadow:0 0 0 4px #efb85c5c}
+.formats{background:#e8f1f3;padding:4.5rem 0}
+.formats h2{font-size:clamp(2rem,3vw,3rem)}
+.columns{display:grid;grid-template-columns:repeat(3,1fr);gap:3rem;margin-top:2rem}
+.columns p{margin-top:.7rem;max-width:31rem}
+.ask{padding:4rem 0}
+.ask h2{font-size:clamp(2rem,3.7vw,3.8rem)}
+.ask .notice{font-weight:600}
+.contact{flex-shrink:0}
+footer .inner{padding:1.5rem 0 2rem;border-top:1px solid #ffffff30;color:#c1d3e2;font-size:.9rem}
+@media(max-width:980px){
+ .pair,.reverse{grid-template-columns:1fr;gap:1.6rem}
+ .reverse .words{order:0}
+ .inner{width:88%;max-width:45rem}
+ h1 br{display:none}h1 br:after{content:' '}
+ .columns{grid-template-columns:1fr;gap:1.7rem}
+ .columns p{max-width:none}
+ .ask .inner{display:block}
+ .contact{display:inline-block}
+ nav a:not(:last-child){display:none}
+}
+@media(max-width:520px){
+ .inner{width:90%}
+ .brand{font-size:1.12rem;gap:.5rem}.brand img{width:32px}
+ header .inner{padding:.7rem 0;gap:.5rem}
+ .pair,.formats,.ask{padding:2.2rem 0}
+ .kicker{font-size:.79rem}
+ h1{font-size:3.2rem}
+ .words p:not(.kicker){margin-top:.8rem}
+ button{margin-top:1.1rem}
+ nav a{font-size:.9rem}
+ .media{border-radius:.5rem}
+}
+.actions,.feedback{display:flex;gap:.8rem;align-items:center;flex-wrap:wrap;margin-top:1.5rem}
+.actions button{margin:0;padding:.75rem .45rem;color:inherit;background:transparent}
+.reverse .contact{color:white;background:#07595a}
+.feedback{flex-direction:column;flex-shrink:0;gap:1.3rem;text-align:center}
+.feedback a:last-child{font-size:1rem}
+@media(max-width:980px){.feedback{align-items:flex-start;text-align:left}}
+@media(max-width:420px){.actions{gap:.65rem}.actions .contact{padding:.82rem 1rem}}
