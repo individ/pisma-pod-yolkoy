@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Две новогодние открытки · Письма под ёлкой</title>
+<meta name="description" content="Нажмите на подарок и прочитайте письмо. Два новогодних поздравления для друзей и коллег, картинки для чата и короткий ролик.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Письма под ёлкой · Что спрятано в подарке?">
+<meta property="og:description" content="Откройте новогоднее письмо для друзей или коллег.">
+<meta property="og:url" content="https://individ.github.io/pisma-pod-yolkoy/otkrytki/">
+<meta property="og:image" content="https://individ.github.io/pisma-pod-yolkoy/otkrytki/vk-cover.png">
+<meta property="og:image:width" content="1983"><meta property="og:image:height" content="793">
+<meta property="og:image:alt" content="Под золотой лентой на подарке спрятан конверт">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://individ.github.io/pisma-pod-yolkoy/otkrytki/">
+<link rel="icon" href="../seal.svg"><link rel="stylesheet" href="../styles.css">
+<style>
+body{background:#071d3b;color:#f6f7fb}header .inner,main,.inner{max-width:70rem}
+main{margin:auto}header a:last-child{flex-shrink:0}figure{margin:0}figure img{display:block;width:100%;height:auto}
+h1{font-size:clamp(2.35rem,5vw,4.2rem)}h2{font-size:clamp(2rem,4vw,3.8rem);color:#ffe7b7}
+.intro{padding:2rem 0 2.8rem}.intro p,.choice p,.movie p{max-width:40rem;margin:1.1rem 0;font-size:1.1rem}
+.copy{color:#ffdc94;display:inline-block;padding:.65rem 0;border-radius:0;background:transparent;margin:0;text-decoration:underline;text-underline-offset:.25rem;font-weight:400}
+.copy:hover{box-shadow:none;color:white}.copy[hidden]{display:none}
+.choice,.movie{display:grid;grid-template-columns:1fr 1.2fr;gap:8%;align-items:center;padding:3rem 0;border-top:1px solid #fff3}
+.choice img,.movie video{border-radius:1rem}.movie{grid-template-columns:1.2fr 1fr}.movie video{width:100%;max-width:22rem;aspect-ratio:9/16;margin:auto}
+.actions{gap:1.3rem;margin-top:1rem}footer .inner{margin-top:0}
+@media(max-width:720px){.choice,.movie{display:flex;flex-direction:column;align-items:flex-start;gap:1.5rem;padding:2rem 0}.choice figure{order:2}.intro{padding:1.4rem 0}.actions{gap:.65rem}.brand{font-size:1.02rem}header a:last-child{font-size:.92rem}.copy{font-size:1rem}.choice img{max-width:25rem}}
+</style>
+</head>
+<body>
+<header><div class="inner"><a class="brand" href="../"><img src="../seal.svg" width="38" height="38" alt="">Письма под ёлкой</a><a href="#clip">Клип · 16 с</a></div></header>
+<main>
+<figure><a href="../friends.html"><img src="vk-cover.png" alt="Открыть подарок с письмом для друзей" width="1983" height="793"></a></figure>
+<div class="inner">
+<section class="intro">
+<h1>Что спрятано в подарке?</h1>
+<p>В одном письме кипит чайник, в другом вспоминают июльскую встречу. Выберите открытку и нажмите на коробку в снегу.</p>
+<div class="actions"><a class="contact" href="../friends.html">Письмо друзьям</a><a class="contact" href="../team.html">Письмо коллеге</a></div>
+<button hidden class="copy" data-image="vk-cover.png">Скопировать зимнюю панораму</button>
+</section>
+<section class="choice">
+<figure><a href="friends.png"><img src="friends.png" width="1080" height="1350" alt="Письмо Ани и Миши с приглашением на новогодние каникулы"></a></figure>
+<div><p class="kicker">Письмо под ёлкой</p><h2>Одна деталь для своих</h2>
+<p>Что сразу узнают ваши друзья? Может быть, на каждой встрече вы кипятите чайник в третий раз, потому что никак не наговоритесь. С этого можно начать поздравление.</p>
+<p>Так письмо выглядит в чате. А в браузере оно открывается с анимацией.</p>
+<div class="actions"><a class="contact" href="../friends.html">Оживить открытку</a><button hidden class="copy" data-image="friends.png">Скопировать картинку</button></div></div>
+</section>
+<section id="clip" class="movie">
+<div><p class="kicker">Почта декабря</p><h2>До 30 писем для команды</h2>
+<p>В одном столбце таблицы имена, в соседнем — пожелания. Посмотрите, как меняется открытка для каждого адресата.</p>
+<div class="actions"><a class="contact" href="../team.html">Открыть письмо Анне</a><a href="pisma-2027.mp4">Открыть видео</a></div>
+<p>Что вам удобнее отправить, картинку или анимацию? Поделитесь мнением в <a href="https://vk.ru/club244364332" rel="noreferrer">сообществе ВКонтакте</a> или <a href="https://www.fl.ru/users/rysis017/portfolio/" rel="noreferrer">на FL.ru</a>.</p></div>
+<video playsinline controls preload="metadata" src="pisma-2027.mp4#t=0.1" aria-label="Как поздравить 30 коллег. Видеопример с вымышленными именами"></video></section>
+</div></main>
+<footer><div class="inner">Сейчас собираем отзывы. Заказы и оплату пока не принимаем. Персонажи вымышлены. При создании проекта использовали ИИ.</div></footer>
+<script>
+if(navigator.clipboard && navigator.clipboard.write && window.ClipboardItem){
+ for (const button of document.querySelectorAll('.copy')){
+   button.hidden=false;
+   const label=button.textContent;
+   button.onclick=async()=>{
+     const src=button.dataset.image;
+     try {
+       const image=fetch(src).then(r=>{if(!r.ok)throw Error();return r.blob()});
+       await navigator.clipboard.write([new ClipboardItem({'image/png':image})]);
+       button.textContent='Картинка скопирована';
+       setTimeout(()=>{button.textContent=label},3000);
+     } catch {location.href=src}
+   };
+ }
+}
+</script>
+</body>
+</html>
